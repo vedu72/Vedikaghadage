@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Books</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+        }
+        nav a {
+            margin: 15px;
+            text-decoration: none;
+            color: black;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            width: 60%;
+            margin: 80px auto;
+        }
+        .book {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            transition: 0.3s;
+        }
+        .book:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+<h1>📖 Library Books</h1>
+
+<div class="grid">
+    <div class="book">Data Structures</div>
+    <div class="book">Operating System</div>
+    <div class="book">Web Technology</div>
+    <div class="book">DBMS</div>
+
+</div>
+
+</body>
+</html>
